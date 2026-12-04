@@ -1,5 +1,16 @@
 = Inventory Items
 
+[IMPORTANT]
+====
+THIS REQUIRES LATEST COMMIT OF THE FEAT/CUSTOMINVENTORY BRANCH. 
+
+Use the PDML (v0.2.0) from that branch to help test addon items. 
+
+Using mods created on an earlier version than PDML v0.2.0 will cause the game to crash.
+
+Do not create public mods for this version of PDML until it is merged into main, as it will cause others to crash.
+====
+
 This section covers adding new items to the player's inventory, such as weapons, masks, heisters, and cosmetics.
 
 Addon items are registered at runtime by PDML. You create the item's data asset in the modkit, list it in your mod's ModData asset, and PDML adds it to the game's item database, store, and inventory once in-game.

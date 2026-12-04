@@ -2,7 +2,7 @@
 
 [IMPORTANT]
 ====
-THIS REQUIRES LATEST COMMIT OF THE FEAT/CUSTOMINVENTORY BRANCH. 
+`THIS REQUIRES LATEST COMMIT OF THE FEAT/CUSTOMINVENTORY BRANCH. `
 
 Use the PDML (v0.2.0) from that branch to help test addon items. 
 
@@ -20,7 +20,7 @@ This section assumes you have completed xref:getting-started:index.adoc[Getting 
 == Pages
 
 * xref:before-you-start.adoc[Before You Start]
-* xref:item-loading.adoc[How PDML Loads Items]
+* xref:register-item.adoc[Register an Item]
 
 == Item types
 
